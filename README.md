@@ -1,5 +1,7 @@
 # omni-link-hustlexp
 
+> **Universal V1 alignment:** omni-link is an engineering-analysis tool for HustleXP, one managed local-work transaction network. The [HustleXP Business and Universal V1 Charter](https://github.com/Sebdysart/HUSTLEXP-DOCS/blob/main/governance/HUSTLEXP_BUSINESS_AND_UNIVERSAL_V1_CHARTER.md) controls business policy. Tool output, inferred docs authority, test counts, or automation results cannot authorize lifecycle changes, provider eligibility, protected merges, deployment, or money movement. Production payment creation remains frozen.
+
 **HustleXP-tailored multi-repo engineering control plane for Claude Code** — powered by the [ruflo](https://github.com/ruvnet/ruflo) orchestration engine with swarm coordination, hybrid vector memory, self-learning orbit loops, docs authority ingestion, Swift↔tRPC bridge analysis, phase-drift gating, bounded automation, branch-aware review workflows, and multi-agent orchestration across the HustleXP iOS, backend, and docs repos.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
